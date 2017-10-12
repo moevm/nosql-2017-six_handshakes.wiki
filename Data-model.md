@@ -20,6 +20,6 @@ JSON
 **Типы и форматы данных:**<br>
 id : integer<br>
 ownerId: integer<br>
-clisterId: string<br>
+clusterId: string<br>
 
 В итоге создаётся запрос, в котором приходят ФИО, фотографии и другая информация в формате строки.
